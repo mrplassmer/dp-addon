@@ -1,0 +1,12 @@
+[ENG]
+Dispel Plasmera — an addon for Lambda Wars.
+
+Created by PLλ5MΞR
+Contains new units, abilities, buildings, reworked Squad Wars and other content.
+No English localization for addon and changelog yet.
+
+[RUS]
+Dispel Plasmera — аддон для Lambda Wars.
+
+Создан PLλ5MΞR
+Добавляет новых юнитов, способности, переработанный Squad Wars и другой контент.
